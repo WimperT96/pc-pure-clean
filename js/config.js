@@ -21,5 +21,13 @@ const CONFIG = {
   },
 
   // Costo de envío a domicilio en la compra simulada (USD)
-  costoEnvio: 2.50
+  costoEnvio: 2.50,
+
+  // Marca de agua sobre todo el sitio (ver js/marca-agua.js).
+  // Para quitarla, cambie activa: true por activa: false.
+  marcaDeAgua: {
+    activa: true,
+    texto: "Sitio web en construcción",
+    autor: "Wimper Tigrero"
+  }
 };

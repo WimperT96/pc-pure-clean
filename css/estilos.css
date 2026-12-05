@@ -32,6 +32,7 @@
    27. Nosotros
    28. Compra simulada (checkout)
    29. Diseño adaptable de páginas internas
+   30. Marca de agua
    ========================================================================== */
 
 
@@ -3075,4 +3076,30 @@ body.carrito-abierto { overflow: hidden; }
   .resumen { padding: var(--esp-5); }
   .confirmacion { padding: var(--esp-6) var(--esp-4); }
   .checkout__botones .boton { padding: 12px 18px; }
+}
+
+
+/* ==========================================================================
+   30. Marca de agua
+   Capa fija encima de todo el sitio (la crea js/marca-agua.js).
+   pointer-events: none deja hacer clic a través de ella.
+   ========================================================================== */
+.marca-agua {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+  background-repeat: repeat;
+  background-position: center;
+}
+
+/* Las fotos no se pueden seleccionar ni arrastrar mientras la marca está activa */
+body:has(.marca-agua) img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* La marca de agua también sale al imprimir */
+@media print {
+  .marca-agua { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }

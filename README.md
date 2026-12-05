@@ -44,6 +44,7 @@ assets/shapes/         Formas decorativas
 - **Agregar un video:** en `js/videos.js`, completar `video` (archivo .mp4 o enlace de YouTube) y `poster` (miniatura).
 - **Cambiar el logo:** reemplazar los cuatro archivos de `assets/img/logo/` manteniendo sus nombres.
 - **Cambiar colores:** editar las variables al inicio de `css/estilos.css`.
+- **Quitar o cambiar la marca de agua:** en `js/config.js`, dentro de `marcaDeAgua`, poner `activa: false` o cambiar el texto.
 
 ## Tecnologías
 
