@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de estilo | P&amp;C Pure and Clean</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
+
+  <!-- Tipografías de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Estilos que solo usa esta página de referencia -->
+  <style>
+    .guia-portada { padding: var(--esp-8) 0 var(--esp-7); overflow: hidden; }
+    .guia-portada img.logo-portada { width: min(420px, 80%); margin-bottom: var(--esp-5); }
+    .muestra-logo { display: grid; place-items: center; min-height: 220px; padding: var(--esp-6); border: 1px solid var(--borde); border-radius: var(--radio); background: var(--blanco); }
+    .muestra-logo--oscura { background: var(--azul-oscuro); border-color: var(--azul-oscuro); }
+    .muestra-logo img { max-height: 160px; }
+    .muestra-logo + p { margin-top: var(--esp-2); text-align: center; }
+    .color { overflow: hidden; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--blanco); }
+    .color__muestra { height: 110px; }
+    .color__datos { padding: var(--esp-4); }
+    .color__datos strong { display: block; color: var(--azul-oscuro); font-family: var(--fuente-titulos); }
+    .fila-botones { display: flex; flex-wrap: wrap; gap: var(--esp-4); align-items: center; padding: var(--esp-5); border-radius: var(--radio); }
+    .fila-botones--azul { background: var(--degradado-azul); }
+    .rejilla-iconos { display: grid; gap: var(--esp-3); grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+    .rejilla-iconos div { display: flex; flex-direction: column; align-items: center; gap: var(--esp-2); padding: var(--esp-4) var(--esp-2); border-radius: var(--radio-chico); background: var(--blanco); color: var(--azul); font-size: 0.75rem; text-align: center; }
+    .rejilla-iconos span { color: var(--texto-suave); }
+    .rejilla-pictos { display: grid; gap: var(--esp-4); grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+    .rejilla-pictos figure { margin: 0; padding: var(--esp-4); border-radius: var(--radio); background: var(--blanco); text-align: center; font-size: 0.82rem; }
+    .rejilla-pictos img { width: 84px; margin: 0 auto var(--esp-2); }
+    .muestra-forma { display: grid; place-items: center; min-height: 160px; border-radius: var(--radio); background: var(--blanco); color: var(--celeste); }
+    .muestra-forma img, .muestra-forma svg { max-height: 120px; }
+  </style>
+</head>
+<body>
+
+  <!-- Portada de la guía -->
+  <header class="seccion guia-portada">
+    <img class="ola ola--arriba-izq" src="assets/shapes/ola-esquina.svg" alt="">
+    <img class="ola ola--abajo-der" src="assets/shapes/ola-esquina.svg" alt="">
+    <img class="burbujas" src="assets/shapes/burbujas.svg" alt="" style="bottom: 14%; right: 6%;">
+    <div class="contenedor">
+      <img class="logo-portada" src="assets/img/logo/logo-color.svg" alt="P&amp;C Pure and Clean">
+      <p class="etiqueta-seccion"><span>00</span> Guía de estilo web</p>
+      <h1>Equilibrio entre <span class="resaltado">ciencia</span> y bienestar</h1>
+      <p class="texto-grande">Referencia visual de la marca para todas las páginas del sitio: logo, colores, tipografías, botones, iconos, tarjetas y formas.</p>
+    </div>
+  </header>
+
+  <!-- 01 Logo -->
+  <section class="seccion seccion--suave">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>01</span> Logo</p>
+        <h2>Versiones del logo</h2>
+        <p>Gota mitad hoja (naturaleza) y mitad matraz (ciencia): el equilibrio entre ciencia y bienestar. Si el logo cambia, solo se reemplazan estos cuatro archivos en <code>assets/img/logo/</code> y todo el sitio se actualiza.</p>
+      </div>
+      <div class="rejilla">
+        <div><div class="muestra-logo"><img src="assets/img/logo/logo-color.svg" alt="Logo a color"></div><p class="texto-chico">logo-color.svg · fondos claros</p></div>
+        <div><div class="muestra-logo muestra-logo--oscura"><img src="assets/img/logo/logo-blanco.svg" alt="Logo blanco"></div><p class="texto-chico">logo-blanco.svg · fondos azules</p></div>
+        <div><div class="muestra-logo"><img src="assets/img/logo/isotipo.svg" alt="Isotipo"></div><p class="texto-chico">isotipo.svg · sellos y tarjetas</p></div>
+        <div><div class="muestra-logo"><img src="assets/img/logo/favicon.svg" alt="Favicon" style="width:32px"></div><p class="texto-chico">favicon.svg · pestaña del navegador (32 px)</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Colores -->
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>02</span> Colores</p>
+        <h2>Paleta de la marca</h2>
+        <p>Celeste, azul, azul oscuro y blanco. Definidos como variables al inicio de <code>css/estilos.css</code>.</p>
+      </div>
+      <div class="rejilla">
+        <div class="color"><div class="color__muestra" style="background:var(--celeste)"></div><div class="color__datos"><strong>Celeste</strong><span class="texto-chico">#57D5FD · confianza, limpieza</span></div></div>
+        <div class="color"><div class="color__muestra" style="background:var(--azul-matraz)"></div><div class="color__datos"><strong>Azul matraz</strong><span class="texto-chico">#0A9FD9 · acentos e iconos</span></div></div>
+        <div class="color"><div class="color__muestra" style="background:var(--azul)"></div><div class="color__datos"><strong>Azul</strong><span class="texto-chico">#0174D0 · botones y enlaces</span></div></div>
+        <div class="color"><div class="color__muestra" style="background:var(--azul-profundo)"></div><div class="color__datos"><strong>Azul profundo</strong><span class="texto-chico">#00519C · letras del logo</span></div></div>
+        <div class="color"><div class="color__muestra" style="background:var(--azul-oscuro)"></div><div class="color__datos"><strong>Azul oscuro</strong><span class="texto-chico">#01427D · títulos, pie de página</span></div></div>
+        <div class="color"><div class="color__muestra" style="background:var(--blanco);border-bottom:1px solid var(--borde)"></div><div class="color__datos"><strong>Blanco</strong><span class="texto-chico">#FFFFFF · pureza, claridad</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Tipografía -->
+  <section class="seccion seccion--suave">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>03</span> Tipografía</p>
+        <h2>Poppins y Nunito</h2>
+        <p>Poppins para títulos (geométrica y redondeada, como la presentación). Nunito para textos (cálida y muy legible).</p>
+      </div>
+      <div class="tarjeta">
+        <h1>Título principal H1</h1>
+        <h2>Título de sección H2</h2>
+        <h3>Subtítulo H3</h3>
+        <h4>Título de tarjeta H4</h4>
+        <p class="texto-grande">Texto destacado: más conocimiento, mayor seguridad.</p>
+        <p>Texto normal: la falta de información genera riesgos para la salud, el medio ambiente y el bienestar de la comunidad. Por eso cada producto viene con su guía de uso seguro.</p>
+        <p class="texto-chico">Texto pequeño: información referencial con fines educativos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Botones -->
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>04</span> Botones</p>
+        <h2>Acciones claras</h2>
+      </div>
+      <div class="fila-botones">
+        <a class="boton" href="#">Ver productos <svg class="icono"><use href="assets/icons/iconos.svg#flecha-derecha"></use></svg></a>
+        <a class="boton boton--contorno" href="#">Aprende a usarlos</a>
+        <a class="boton boton--suave" href="#"><svg class="icono"><use href="assets/icons/iconos.svg#carrito"></use></svg> Agregar</a>
+        <a class="boton boton--chico" href="#">Botón chico</a>
+        <button class="boton-icono" aria-label="Buscar"><svg class="icono"><use href="assets/icons/iconos.svg#buscar"></use></svg></button>
+        <button class="boton-icono" aria-label="Carrito"><svg class="icono"><use href="assets/icons/iconos.svg#carrito"></use></svg></button>
+      </div>
+      <div class="fila-botones fila-botones--azul" style="margin-top: var(--esp-4);">
+        <a class="boton boton--claro" href="#">Botón sobre fondo azul</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Iconos -->
+  <section class="seccion seccion--suave">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>05</span> Iconos</p>
+        <h2>Set de iconos</h2>
+        <p>Un solo archivo (<code>assets/icons/iconos.svg</code>). Cada icono toma el color del texto.</p>
+      </div>
+      <div class="rejilla-iconos" id="rejilla-iconos"></div>
+    </div>
+  </section>
+
+  <!-- 06 Pictogramas -->
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>06</span> Pictogramas</p>
+        <h2>Pictogramas de peligro</h2>
+        <p>Versión simplificada del Sistema Globalmente Armonizado (SGA). Se usan en las fichas y en la sección Educación.</p>
+      </div>
+      <div class="rejilla-pictos" id="rejilla-pictos"></div>
+    </div>
+  </section>
+
+  <!-- 07 Tarjetas -->
+  <section class="seccion seccion--suave">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>07</span> Tarjetas</p>
+        <h2>Confianza y productos</h2>
+      </div>
+      <div class="rejilla" style="margin-bottom: var(--esp-6);">
+        <div class="tarjeta tarjeta-confianza"><span class="icono-circulo"><svg class="icono"><use href="assets/icons/iconos.svg#escudo"></use></svg></span><div><h4>Productos de calidad</h4><p>Garantía y respaldo en cada compra.</p></div></div>
+        <div class="tarjeta tarjeta-confianza"><span class="icono-circulo"><svg class="icono"><use href="assets/icons/iconos.svg#libro"></use></svg></span><div><h4>Contenido educativo</h4><p>Aprende y usa con seguridad.</p></div></div>
+        <div class="tarjeta tarjeta-confianza"><span class="icono-circulo"><svg class="icono"><use href="assets/icons/iconos.svg#candado"></use></svg></span><div><h4>Compra segura</h4><p>Tu información también está protegida.</p></div></div>
+        <div class="tarjeta tarjeta-confianza"><span class="icono-circulo"><svg class="icono"><use href="assets/icons/iconos.svg#soporte"></use></svg></span><div><h4>Asesoría y soporte</h4><p>Estamos para ayudarte en todo momento.</p></div></div>
+      </div>
+      <div class="rejilla" style="max-width: 820px;">
+        <article class="tarjeta-producto">
+          <div class="tarjeta-producto__imagen">
+            <img class="sello-marca" src="assets/img/logo/isotipo.svg" alt="P&amp;C">
+            <img src="assets/shapes/forma-organica.svg" alt="Imagen provisional del producto">
+          </div>
+          <div class="tarjeta-producto__cuerpo">
+            <span class="insignia insignia--medio">Precaución media</span>
+            <h3>Hipoclorito de sodio 5%</h3>
+            <p class="texto-chico">Desinfección · 1 L</p>
+            <div class="tarjeta-producto__acciones">
+              <span class="precio">$1.50</span>
+              <button class="boton boton--chico"><svg class="icono"><use href="assets/icons/iconos.svg#carrito"></use></svg> Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta-producto">
+          <div class="tarjeta-producto__imagen">
+            <img class="sello-marca" src="assets/img/logo/isotipo.svg" alt="P&amp;C">
+            <img src="assets/shapes/forma-organica.svg" alt="Imagen provisional del producto">
+          </div>
+          <div class="tarjeta-producto__cuerpo">
+            <span class="insignia insignia--bajo">Precaución baja</span>
+            <h3>Guantes de nitrilo</h3>
+            <p class="texto-chico">Equipo de protección · Talla M</p>
+            <div class="tarjeta-producto__acciones">
+              <span class="precio">$3.50</span>
+              <button class="boton boton--chico"><svg class="icono"><use href="assets/icons/iconos.svg#carrito"></use></svg> Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta-producto">
+          <div class="tarjeta-producto__imagen">
+            <img class="sello-marca" src="assets/img/logo/isotipo.svg" alt="P&amp;C">
+            <img src="assets/shapes/forma-organica.svg" alt="Imagen provisional del producto">
+          </div>
+          <div class="tarjeta-producto__cuerpo">
+            <span class="insignia insignia--alto">Precaución alta</span>
+            <h3>Ácido muriático</h3>
+            <p class="texto-chico">Línea fuerte · 1 L</p>
+            <div class="tarjeta-producto__acciones">
+              <span class="precio">$2.60</span>
+              <button class="boton boton--chico"><svg class="icono"><use href="assets/icons/iconos.svg#carrito"></use></svg> Agregar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 Formularios -->
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>08</span> Formularios</p>
+        <h2>Campos, buscador y cantidad</h2>
+      </div>
+      <div class="rejilla">
+        <div>
+          <div class="campo"><label for="nombre">Nombre completo</label><input id="nombre" type="text" placeholder="Ej. María Pérez"></div>
+          <div class="campo"><label for="entrega">Forma de entrega</label><select id="entrega"><option>Retiro en tienda</option><option>Envío a domicilio</option></select></div>
+        </div>
+        <div>
+          <div class="campo"><label for="buscar">Buscador</label>
+            <div class="buscador"><input id="buscar" type="search" placeholder="Buscar productos..."><button class="boton-icono" aria-label="Buscar"><svg class="icono"><use href="assets/icons/iconos.svg#buscar"></use></svg></button></div>
+          </div>
+          <div class="campo"><label>Cantidad</label>
+            <div class="cantidad"><button aria-label="Menos"><svg class="icono"><use href="assets/icons/iconos.svg#menos"></use></svg></button><span>1</span><button aria-label="Más"><svg class="icono"><use href="assets/icons/iconos.svg#mas"></use></svg></button></div>
+          </div>
+          <div class="campo"><label>Insignias</label>
+            <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="insignia">Nuevo</span><span class="insignia insignia--bajo">Precaución baja</span><span class="insignia insignia--medio">Precaución media</span><span class="insignia insignia--alto">Precaución alta</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 Formas -->
+  <section class="seccion seccion--suave">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <p class="etiqueta-seccion"><span>09</span> Formas</p>
+        <h2>Formas curvas y orgánicas</h2>
+        <p>Transmiten fluidez, seguridad y cercanía. Están en <code>assets/shapes/</code>.</p>
+      </div>
+      <div class="rejilla">
+        <div class="muestra-forma"><img src="assets/shapes/ola-esquina.svg" alt="Ola de esquina"></div>
+        <div class="muestra-forma"><img src="assets/shapes/burbujas.svg" alt="Burbujas"></div>
+        <div class="muestra-forma"><img src="assets/shapes/hoja.svg" alt="Hoja"></div>
+        <div class="muestra-forma"><img src="assets/shapes/forma-organica.svg" alt="Forma orgánica"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lista de iconos y pictogramas (solo para esta guía) -->
+  <script>
+    const iconos = ["buscar", "carrito", "menu", "cerrar", "flecha-derecha", "flecha-izquierda", "chevron-abajo",
+      "mas", "menos", "papelera", "check", "filtro", "ojo", "play", "usuario", "escudo", "libro", "candado",
+      "soporte", "matraz", "gota", "hoja", "estrella", "brillo", "alerta", "info", "prohibido", "ventilacion",
+      "hogar", "paquete", "guantes", "gafas", "mascarilla", "camion", "tarjeta", "telefono", "correo",
+      "ubicacion", "reloj", "mensaje", "facebook", "instagram", "tiktok"];
+
+    document.getElementById("rejilla-iconos").innerHTML = iconos.map(nombre =>
+      `<div><svg class="icono icono--grande"><use href="assets/icons/iconos.svg#${nombre}"></use></svg><span>${nombre}</span></div>`
+    ).join("");
+
+    const pictogramas = [["inflamable", "Inflamable"], ["corrosivo", "Corrosivo"], ["irritante", "Irritante / nocivo"],
+      ["toxico", "Tóxico"], ["salud", "Peligro para la salud"], ["ambiente", "Medio ambiente"],
+      ["comburente", "Comburente"], ["explosivo", "Explosivo"], ["gas", "Gas a presión"]];
+
+    document.getElementById("rejilla-pictos").innerHTML = pictogramas.map(([archivo, nombre]) =>
+      `<figure><img src="assets/icons/pictogramas/${archivo}.svg" alt="${nombre}"><figcaption>${nombre}</figcaption></figure>`
+    ).join("");
+  </script>
+</body>
+</html>

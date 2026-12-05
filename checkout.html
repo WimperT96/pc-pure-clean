@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finalizar compra | P&amp;C Pure and Clean</title>
+  <meta name="description" content="Compra simulada de demostración.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="checkout">
+
+  <header class="cabecera" id="cabecera"></header>
+
+  <main>
+    <section class="seccion seccion--checkout">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Ruta"><a href="index.html">Inicio</a> <span>/</span> Finalizar compra</nav>
+        <h1>Finalizar compra</h1>
+        <p class="aviso-demo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#info"></use></svg> Sitio de demostración académica: no se realizan cobros ni envíos reales.</p>
+
+        <!-- Indicador de pasos -->
+        <ol class="pasos" id="pasos">
+          <li data-paso="1"><span>1</span> Datos</li>
+          <li data-paso="2"><span>2</span> Entrega</li>
+          <li data-paso="3"><span>3</span> Pago</li>
+          <li data-paso="4"><span>4</span> Confirmación</li>
+        </ol>
+
+        <div class="checkout" id="checkout">
+          <form class="tarjeta formulario" id="checkout-formulario" novalidate>
+
+            <!-- Paso 1: datos personales -->
+            <fieldset data-paso="1">
+              <legend>Tus datos</legend>
+              <div class="campo"><label for="compra-nombre">Nombre completo *</label><input id="compra-nombre" name="nombre" type="text" required autocomplete="name"></div>
+              <div class="formulario__fila">
+                <div class="campo"><label for="compra-telefono">Teléfono *</label><input id="compra-telefono" name="telefono" type="tel" required autocomplete="tel" placeholder="09XXXXXXXX"></div>
+                <div class="campo"><label for="compra-correo">Correo electrónico *</label><input id="compra-correo" name="correo" type="email" required autocomplete="email"></div>
+              </div>
+            </fieldset>
+
+            <!-- Paso 2: forma de entrega -->
+            <fieldset data-paso="2" hidden>
+              <legend>Forma de entrega</legend>
+              <div class="opciones">
+                <label class="opcion">
+                  <input type="radio" name="entrega" value="retiro" checked>
+                  <span class="opcion__caja">
+                    <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#hogar"></use></svg>
+                    <strong>Retiro en tienda</strong>
+                    <small>Gratis · Yaguachi</small>
+                  </span>
+                </label>
+                <label class="opcion">
+                  <input type="radio" name="entrega" value="domicilio">
+                  <span class="opcion__caja">
+                    <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#camion"></use></svg>
+                    <strong>Envío a domicilio</strong>
+                    <small id="texto-costo-envio"></small>
+                  </span>
+                </label>
+              </div>
+              <div id="campos-domicilio" hidden>
+                <div class="campo"><label for="compra-direccion">Dirección *</label><input id="compra-direccion" name="direccion" type="text" autocomplete="street-address"></div>
+                <div class="campo"><label for="compra-referencia">Referencia</label><input id="compra-referencia" name="referencia" type="text" placeholder="Ej. frente al parque central"></div>
+              </div>
+            </fieldset>
+
+            <!-- Paso 3: forma de pago -->
+            <fieldset data-paso="3" hidden>
+              <legend>Forma de pago</legend>
+              <div class="opciones">
+                <label class="opcion">
+                  <input type="radio" name="pago" value="Transferencia bancaria" checked>
+                  <span class="opcion__caja">
+                    <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#paquete"></use></svg>
+                    <strong>Transferencia</strong>
+                    <small>Datos al confirmar</small>
+                  </span>
+                </label>
+                <label class="opcion">
+                  <input type="radio" name="pago" value="Pago contra entrega">
+                  <span class="opcion__caja">
+                    <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#mensaje"></use></svg>
+                    <strong>Contra entrega</strong>
+                    <small>Pagas al recibir</small>
+                  </span>
+                </label>
+                <label class="opcion">
+                  <input type="radio" name="pago" value="Tarjeta (simulada)">
+                  <span class="opcion__caja">
+                    <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#tarjeta"></use></svg>
+                    <strong>Tarjeta</strong>
+                    <small>Simulación</small>
+                  </span>
+                </label>
+              </div>
+              <p class="nota-pago"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#candado"></use></svg> En esta demostración no se solicitan datos de tarjeta ni se procesa ningún pago.</p>
+            </fieldset>
+
+            <p class="formulario__error" id="checkout-error" role="alert" hidden>Revisa los campos marcados con *.</p>
+
+            <div class="checkout__botones">
+              <button class="boton boton--suave" type="button" id="checkout-atras" hidden><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#flecha-izquierda"></use></svg> Atrás</button>
+              <button class="boton" type="submit" id="checkout-siguiente">Continuar <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#flecha-derecha"></use></svg></button>
+            </div>
+          </form>
+
+          <!-- Resumen del pedido -->
+          <aside class="tarjeta resumen" id="resumen">
+            <h3>Resumen del pedido</h3>
+            <ul class="resumen__lista" id="resumen-lista"></ul>
+            <div class="resumen__fila"><span>Subtotal</span><span id="resumen-subtotal"></span></div>
+            <div class="resumen__fila"><span>Envío</span><span id="resumen-envio"></span></div>
+            <div class="resumen__fila resumen__total"><span>Total</span><span id="resumen-total"></span></div>
+            <a class="enlace-video" href="productos.html"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#flecha-izquierda"></use></svg> Seguir comprando</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie" id="pie"></footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/productos.js" defer></script>
+  <script src="js/videos.js" defer></script>
+  <script src="js/componentes.js" defer></script>
+  <script src="js/carrito.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+</body>
+</html>

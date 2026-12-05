@@ -1,0 +1,5 @@
+<!-- Hoja decorativa (naturaleza) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path d="M12 88C10 46 38 16 90 10C94 60 66 90 12 88Z" fill="#0A9FD9"/>
+  <path d="M18 82Q48 52 80 20" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+</svg>

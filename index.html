@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P&amp;C Pure and Clean | Productos químicos para un futuro más seguro</title>
+  <meta name="description" content="Productos químicos de limpieza, desinfección y protección, con guías y videos para usarlos de forma correcta y segura.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
+
+  <!-- Tipografías: Poppins (títulos) y Nunito (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="inicio">
+
+  <!-- La cabecera se carga desde js/componentes.js -->
+  <header class="cabecera" id="cabecera"></header>
+
+  <main>
+
+    <!-- ===== Portada ===== -->
+    <section class="portada">
+      <img class="ola ola--arriba-der" src="assets/shapes/ola-esquina.svg" alt="">
+      <img class="ola ola--abajo-izq" src="assets/shapes/ola-esquina.svg" alt="">
+
+      <div class="contenedor portada__rejilla">
+        <div class="portada__texto">
+          <p class="etiqueta-seccion"><span>P&amp;C</span> Productos químicos para un futuro más seguro</p>
+          <h1>Productos químicos <span class="resaltado">con conocimiento</span>, para un uso seguro.</h1>
+          <p class="texto-grande">Productos de limpieza, desinfección y protección, junto con guías claras para usarlos sin riesgos en tu hogar, tu negocio y tu comunidad.</p>
+          <div class="portada__botones">
+            <a class="boton" href="productos.html">Ver productos <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#flecha-derecha"></use></svg></a>
+            <a class="boton boton--contorno" href="educacion.html">Aprende a usarlos</a>
+          </div>
+          <ul class="portada__datos">
+            <li><strong>18</strong> productos</li>
+            <li><strong>6</strong> guías de uso seguro</li>
+            <li><strong>6</strong> videos educativos</li>
+          </ul>
+        </div>
+
+        <div class="portada__visual">
+          <img class="portada__imagen" src="assets/img/hero/portada.webp" alt="Productos P&amp;C Pure and Clean: cloro, detergente y desengrasante rodeados de gotas de agua y hojas">
+          <img class="burbujas" src="assets/shapes/burbujas.svg" alt="" style="top: -10px; left: 8%;">
+          <div class="chip-flotante chip-flotante--1">
+            <span class="icono-circulo icono-circulo--azul"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#escudo"></use></svg></span>
+            <div><strong>Uso seguro</strong><span>y responsable</span></div>
+          </div>
+          <div class="chip-flotante chip-flotante--2">
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#hoja"></use></svg></span>
+            <div><strong>Cuidado</strong><span>del entorno</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Bloques de confianza ===== -->
+    <section class="confianza">
+      <div class="contenedor">
+        <div class="confianza__rejilla">
+          <div class="tarjeta tarjeta-confianza aparecer">
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#escudo"></use></svg></span>
+            <div><h4>Productos de calidad</h4><p>Garantía y respaldo en cada compra.</p></div>
+          </div>
+          <div class="tarjeta tarjeta-confianza aparecer">
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#libro"></use></svg></span>
+            <div><h4>Contenido educativo</h4><p>Aprende y usa con seguridad.</p></div>
+          </div>
+          <div class="tarjeta tarjeta-confianza aparecer">
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#candado"></use></svg></span>
+            <div><h4>Compra segura</h4><p>Tu información también está protegida.</p></div>
+          </div>
+          <div class="tarjeta tarjeta-confianza aparecer">
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#soporte"></use></svg></span>
+            <div><h4>Asesoría y soporte</h4><p>Estamos para ayudarte en todo momento.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Categorías ===== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta-seccion"><span>01</span> Nuestros productos</p>
+          <h2>Todo para una limpieza <span class="resaltado">segura</span></h2>
+          <p>Cada producto incluye su ficha con medidas de seguridad, primeros auxilios y forma correcta de almacenarlo.</p>
+        </div>
+        <div class="rejilla rejilla--4" id="categorias-inicio"></div>
+      </div>
+    </section>
+
+    <!-- ===== Productos destacados ===== -->
+    <section class="seccion seccion--suave">
+      <img class="ola ola--arriba-izq" src="assets/shapes/ola-esquina.svg" alt="">
+      <div class="contenedor">
+        <div class="encabezado-fila">
+          <div class="encabezado-seccion">
+            <p class="etiqueta-seccion"><span>02</span> Destacados</p>
+            <h2>Los más elegidos</h2>
+          </div>
+          <a class="boton boton--contorno" href="productos.html">Ver todo el catálogo</a>
+        </div>
+        <div class="rejilla rejilla--4" id="productos-destacados"></div>
+      </div>
+    </section>
+
+    <!-- ===== Insight de marca ===== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="insight aparecer">
+          <img class="burbujas" src="assets/shapes/burbujas.svg" alt="" style="top: 24px; right: 32px; opacity: .5;">
+          <svg class="insight__comillas" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-10 4-18 14-22l2 4c-6 3-8 7-8 11h6v11H8zm18 0c0-10 4-18 14-22l2 4c-6 3-8 7-8 11h6v11H26z" fill="currentColor"/></svg>
+          <blockquote>
+            La gente no solo necesita productos químicos, necesita <span>saber cómo usarlos</span> sin ponerse en riesgo.
+          </blockquote>
+          <p class="insight__pie">Por eso no basta con vender: educamos, acompañamos y generamos confianza.</p>
+          <div class="insight__formula">Más conocimiento <span>=</span> Mayor seguridad</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Uso seguro ===== -->
+    <section class="seccion seccion--suave">
+      <img class="ola ola--abajo-der" src="assets/shapes/ola-esquina.svg" alt="">
+      <div class="contenedor">
+        <div class="encabezado-seccion encabezado-seccion--centro">
+          <p class="etiqueta-seccion"><span>03</span> Uso seguro</p>
+          <h2>Antes de usar cualquier químico</h2>
+          <p>Cuatro hábitos sencillos que evitan la mayoría de accidentes en casa.</p>
+        </div>
+        <div class="rejilla rejilla--4">
+          <div class="tarjeta consejo aparecer">
+            <span class="consejo__numero">1</span>
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#info"></use></svg></span>
+            <h3>Lee la etiqueta</h3>
+            <p>Revisa los pictogramas de peligro y las instrucciones antes de abrir el envase.</p>
+          </div>
+          <div class="tarjeta consejo aparecer">
+            <span class="consejo__numero">2</span>
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#prohibido"></use></svg></span>
+            <h3>Nunca mezcles</h3>
+            <p>Combinar cloro con amoníaco o ácidos libera gases tóxicos.</p>
+          </div>
+          <div class="tarjeta consejo aparecer">
+            <span class="consejo__numero">3</span>
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#guantes"></use></svg></span>
+            <h3>Protégete</h3>
+            <p>Usa guantes, gafas y mandil, sobre todo con productos de la línea fuerte.</p>
+          </div>
+          <div class="tarjeta consejo aparecer">
+            <span class="consejo__numero">4</span>
+            <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#ventilacion"></use></svg></span>
+            <h3>Ventila y guarda bien</h3>
+            <p>Trabaja con ventanas abiertas y guarda los envases lejos de los niños.</p>
+          </div>
+        </div>
+        <div class="centrado">
+          <a class="boton" href="educacion.html">Ver guías completas <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#flecha-derecha"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Videos educativos ===== -->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="encabezado-fila">
+          <div class="encabezado-seccion">
+            <p class="etiqueta-seccion"><span>04</span> Videos educativos</p>
+            <h2>Aprende viendo</h2>
+            <p>Videos cortos y animados para usar cada producto de forma correcta.</p>
+          </div>
+          <a class="boton boton--contorno" href="educacion.html#videos">Ver todos los videos</a>
+        </div>
+        <div class="rejilla rejilla--3" id="videos-inicio"></div>
+      </div>
+    </section>
+
+    <!-- ===== Cierre ===== -->
+    <section class="seccion seccion--cierre">
+      <div class="contenedor">
+        <div class="cierre aparecer">
+          <img class="ola ola--arriba-der" src="assets/shapes/ola-esquina.svg" alt="" style="opacity:.25">
+          <img class="cierre__logo" src="assets/img/logo/logo-blanco.svg" alt="P&amp;C Pure and Clean">
+          <div class="cierre__texto">
+            <h2>Más que productos, <span>creamos conciencia.</span></h2>
+            <p>Encuentra lo que necesitas y aprende a usarlo de forma correcta, segura y responsable.</p>
+            <div class="portada__botones">
+              <a class="boton boton--claro" href="productos.html">Ver productos</a>
+              <a class="boton boton--contorno-claro" href="nosotros.html#contacto">Contáctanos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- El pie de página se carga desde js/componentes.js -->
+  <footer class="pie" id="pie"></footer>
+
+  <!-- Scripts (el orden importa: primero los datos, luego las funciones) -->
+  <script src="js/config.js" defer></script>
+  <script src="js/productos.js" defer></script>
+  <script src="js/videos.js" defer></script>
+  <script src="js/componentes.js" defer></script>
+  <script src="js/carrito.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

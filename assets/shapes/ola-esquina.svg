@@ -1,0 +1,10 @@
+<!-- Ola organica para esquinas (como en la presentacion). Se rota con CSS para cada esquina. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B9EBFF"/><stop offset="1" stop-color="#57D5FD"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H400C380 40 330 60 270 70C190 84 150 120 120 180C95 230 55 270 0 300Z" fill="url(#g1)" opacity=".55"/>
+  <path d="M0 0H250C235 30 200 45 160 55C105 70 75 100 55 150C42 182 25 205 0 215Z" fill="url(#g1)" opacity=".85"/>
+</svg>

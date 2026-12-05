@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Producto | P&amp;C Pure and Clean</title>
+  <meta name="description" content="Ficha del producto con especificaciones, medidas de seguridad, primeros auxilios y almacenamiento.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="productos">
+
+  <header class="cabecera" id="cabecera"></header>
+
+  <main>
+    <!-- El contenido de la ficha se completa desde js/ficha.js según el producto elegido -->
+    <section class="seccion seccion--ficha">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Ruta" id="ficha-migas"></nav>
+
+        <div class="ficha" id="ficha">
+          <!-- Imagen del producto -->
+          <div class="ficha__galeria">
+            <div class="ficha__imagen">
+              <img class="sello-marca" src="assets/img/logo/isotipo.svg" alt="">
+              <img id="ficha-imagen" src="" alt="">
+            </div>
+            <div class="ficha__pictogramas" id="ficha-pictogramas"></div>
+          </div>
+
+          <!-- Datos de compra -->
+          <div class="ficha__datos">
+            <span class="insignia" id="ficha-categoria"></span>
+            <h1 id="ficha-nombre"></h1>
+            <div id="ficha-precaucion"></div>
+            <p class="texto-grande" id="ficha-resumen"></p>
+
+            <p class="ficha__precio"><span class="precio" id="ficha-precio"></span> <span class="texto-chico">IVA incluido</span></p>
+
+            <div class="ficha__opciones">
+              <p class="ficha__etiqueta">Presentación</p>
+              <div class="presentaciones" id="ficha-presentaciones" role="radiogroup" aria-label="Presentación"></div>
+            </div>
+
+            <div class="ficha__compra">
+              <div class="cantidad" aria-label="Cantidad">
+                <button id="ficha-menos" aria-label="Quitar uno"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#menos"></use></svg></button>
+                <span id="ficha-cantidad">1</span>
+                <button id="ficha-mas" aria-label="Agregar uno"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#mas"></use></svg></button>
+              </div>
+              <button class="boton" id="ficha-agregar"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#carrito"></use></svg> Agregar al carrito</button>
+            </div>
+
+            <ul class="ficha__garantias">
+              <li><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#escudo"></use></svg> Producto de calidad</li>
+              <li><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#camion"></use></svg> Retiro o envío en Yaguachi</li>
+              <li><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#libro"></use></svg> Guía de uso incluida</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Pestañas de información -->
+        <div class="pestanas" id="ficha-pestanas">
+          <div class="pestanas__botones" role="tablist" id="pestanas-botones"></div>
+          <div class="pestanas__contenido" id="pestanas-contenido"></div>
+        </div>
+
+        <!-- Video relacionado -->
+        <div class="franja-aviso" id="ficha-video"></div>
+      </div>
+    </section>
+
+    <!-- Productos relacionados -->
+    <section class="seccion seccion--suave">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta-seccion"><span>+</span> Recomendados</p>
+          <h2 id="relacionados-titulo">Productos relacionados</h2>
+        </div>
+        <div class="rejilla rejilla--4" id="ficha-relacionados"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie" id="pie"></footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/productos.js" defer></script>
+  <script src="js/fichas.js" defer></script>
+  <script src="js/videos.js" defer></script>
+  <script src="js/componentes.js" defer></script>
+  <script src="js/carrito.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/ficha.js" defer></script>
+</body>
+</html>

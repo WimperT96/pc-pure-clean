@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos | P&amp;C Pure and Clean</title>
+  <meta name="description" content="Catálogo de productos de limpieza, desinfección y equipos de protección con su información de uso seguro.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="productos">
+
+  <header class="cabecera" id="cabecera"></header>
+
+  <main>
+    <!-- Encabezado de la página -->
+    <section class="banner-pagina">
+      <img class="ola ola--arriba-der" src="assets/shapes/ola-esquina.svg" alt="">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Ruta"><a href="index.html">Inicio</a> <span>/</span> Productos</nav>
+        <h1>Nuestros productos</h1>
+        <p class="texto-grande">Cada producto incluye su ficha con instrucciones de uso, medidas de seguridad y primeros auxilios.</p>
+      </div>
+    </section>
+
+    <section class="seccion seccion--catalogo">
+      <div class="contenedor">
+
+        <!-- Herramientas: buscador, filtros y orden -->
+        <div class="catalogo__herramientas">
+          <div class="buscador">
+            <svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#buscar"></use></svg>
+            <input type="search" id="catalogo-buscar" placeholder="Buscar por nombre o uso..." aria-label="Buscar productos">
+          </div>
+          <div class="campo campo--en-linea">
+            <label for="catalogo-orden">Ordenar</label>
+            <select id="catalogo-orden">
+              <option value="destacados">Destacados</option>
+              <option value="precio-menor">Precio: menor a mayor</option>
+              <option value="precio-mayor">Precio: mayor a menor</option>
+              <option value="nombre">Nombre (A-Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filtros" id="catalogo-filtros" role="group" aria-label="Filtrar por categoría"></div>
+
+        <p class="catalogo__resultado" id="catalogo-resultado" aria-live="polite"></p>
+
+        <div class="rejilla rejilla--catalogo" id="catalogo-lista"></div>
+
+        <!-- Mensaje cuando la búsqueda no encuentra nada -->
+        <div class="catalogo__vacio" id="catalogo-vacio" hidden>
+          <span class="icono-circulo"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#buscar"></use></svg></span>
+          <h3>No encontramos productos</h3>
+          <p>Prueba con otra palabra o revisa todas las categorías.</p>
+          <button class="boton boton--suave" id="catalogo-limpiar">Ver todos los productos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aviso educativo -->
+    <section class="seccion seccion--sin-arriba">
+      <div class="contenedor">
+        <div class="franja-aviso">
+          <span class="icono-circulo icono-circulo--azul"><svg class="icono" aria-hidden="true"><use href="assets/icons/iconos.svg#libro"></use></svg></span>
+          <div>
+            <h3>¿Primera vez usando estos productos?</h3>
+            <p>Revisa nuestras guías de uso seguro antes de comprar productos de la línea fuerte.</p>
+          </div>
+          <a class="boton" href="educacion.html">Ir a Educación</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie" id="pie"></footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/productos.js" defer></script>
+  <script src="js/videos.js" defer></script>
+  <script src="js/componentes.js" defer></script>
+  <script src="js/carrito.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+</body>
+</html>
